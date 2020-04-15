@@ -1,6 +1,6 @@
-This test plan is **generic** to all ecommerce plugins.
+When you're developing an ecommerce plugin, the plugin is considered working if the test plan below passed.
 
-When you're developing an ecommerce plugin, the plugin is considered working if this test plan passed.
+> This test plan is **generic** to all ecommerce plugins
 
 ### Admin
 
