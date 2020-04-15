@@ -1,0 +1,9 @@
+1. Create a new tag with format `<plugin-name>-<version>`. Example: `MagentoV1-1.0.0`, `OpencartV1-1.3.2`
+   - `plugin-name` must have the format `<ecommerce-name>V<major-version>`
+   - `version` must follows [Semantic Versioning](https://semver.org)
+
+2. A release will be automatically created
+   
+   > Make sure that `plugin-name` is registered on [Github Release Workflow](https://github.com/indodana/paylater-ecommerce-plugin-php/blob/master/.github/workflows/release.yml). Else, this won't work
+
+3. Include the link of zipped file on the release to [Indodana PayLater Documentation](https://indodana.gitbook.io/indodana-paylater/integrations/e-commerce-plugins) so the merchant can download it
