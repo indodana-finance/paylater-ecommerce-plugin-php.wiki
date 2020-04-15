@@ -1,4 +1,4 @@
-# Developer Test Plan
+# Development Test Plan
 
 This test plan is **generic** to all e-commerce plug-ins.
 
