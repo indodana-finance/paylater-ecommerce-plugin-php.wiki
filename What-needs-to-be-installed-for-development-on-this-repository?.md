@@ -6,7 +6,7 @@
    $ sudo apt-get update
    ```
 
-2. Install PHP 5.6 & it's required modules
+2. Install `PHP 5.6` & it's required modules
 
    ```shell
    $ sudo apt-get install \
@@ -26,7 +26,7 @@
        php5.6-fpm
    ```
 
-3. Install PHP 7.2 & it's required modules
+3. Install `PHP 7.2` & it's required modules
 
    ```shell
    $ sudo apt-get install \
