@@ -45,10 +45,10 @@
        php7.2-fpm
    ```
 
-4. Install `composer` globally
+4. Install `composer` globally. Reference [here](https://stackoverflow.com/questions/17079822/trying-to-install-composer-to-get-set-up-with-laravel-framework)
 
    ```shell
-   # Make sure that `/usr/local/bin is` in your `$PATH`
+   # Make sure that /usr/local/bin is in your $PATH
    $ echo $PATH
 
    # Install composer
