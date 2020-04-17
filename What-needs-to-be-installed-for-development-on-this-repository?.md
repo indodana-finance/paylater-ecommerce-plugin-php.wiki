@@ -44,3 +44,14 @@
        php7.2-zip \
        php7.2-fpm
    ```
+
+4. Install `composer` globally
+
+   ```shell
+   # Make sure that `/usr/local/bin is` in your `$PATH`
+   $ echo $PATH
+
+   # Install composer
+   $ curl -sS https://getcomposer.org/installer | php
+   $ sudo mv composer.phar /usr/local/bin/composer
+   ```
