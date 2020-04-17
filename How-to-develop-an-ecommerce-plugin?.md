@@ -24,6 +24,7 @@ To explain what each file/directory inside `PLUGIN_NAME` is used for:
 - **README.md**: plugin's specific documentation
 
 ## Running the site
+
 We're using `Makefile` to install dependencies, build and run the site. Our conventions are:
 ```shell
 # We're using Woocommerce V4 as the example
@@ -37,3 +38,13 @@ $ make woocommercev4-build
 # Run. Format: <PLUGIN_NAME>-serve
 $ make woocommercev4-serve
 ```
+
+To simplify the development, we hardcoded the deployment port for each plugin to ensure that running multiple ecommerce sites not clashed:
+
+| Plugin         | Port |
+| -------------- | ---- |
+| Opencart V1    | 6101 |
+| Opencart V2    | 6102 |
+| Woocommerce V3 | 6203 |
+| Woocommerce V4 | 6204 |
+| Magento V1     | 6301 |
