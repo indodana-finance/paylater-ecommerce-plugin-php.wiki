@@ -23,6 +23,10 @@ To explain what each file/directory inside `PLUGIN_NAME` is used for:
 - **composer.json** & **composer-lock.json**: list of composer dependencies
 - **README.md**: plugin's specific documentation
 
+## Setup the Site
+
+Please follow `README.md` for the specific ecommerce plugin for more details.
+
 ## Running the Site
 
 We're using `Makefile` to install dependencies, build and run the site. Our conventions are:
