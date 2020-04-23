@@ -13,7 +13,7 @@ PROJECT_DIR
     ├── README.md
 ```
 
-**PLUGIN_NAME** must be lowercased and has format `<ecommerce-name>v<major-version>`.   
+`PLUGIN_NAME` must be *lowercased* and has format `<ecommerce-name>v<major-version>`.   
 Example: `woocommercev4`, `opencartv1`
 
 To explain what each file/directory inside `PLUGIN_NAME` is used for:
