@@ -6,9 +6,11 @@
 - Perform checkout to Indodana payment page when proceeding the checkout
 
 ### Admin
+
 - Update merchant configuration
 
 ### Automatic
+
 - Report to Sentry if errors happened
   > Sentry will retrieve the DSN from Indodana API
 - Notify pending transaction from Indodana
