@@ -23,11 +23,11 @@ To explain what each file/directory inside `PLUGIN_NAME` is used for:
 - **composer.json** & **composer-lock.json**: list of composer dependencies
 - **README.md**: plugin's specific documentation
 
-## Running the site
+## Running the Site
 
 We're using `Makefile` to install dependencies, build and run the site. Our conventions are:
 ```shell
-# We're using Woocommerce V4 as the example
+# We'll be using Woocommerce V4 as the example
 
 # Install dependencies. Format: <PLUGIN_NAME>-install-dependencies
 $ make woocommercev4-install-dependencies
