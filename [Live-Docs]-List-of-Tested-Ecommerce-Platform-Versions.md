@@ -1,0 +1,1 @@
+Please request the maintainer if you happen to successfully run the plugin on an ecommerce platform with different specifications than below.
