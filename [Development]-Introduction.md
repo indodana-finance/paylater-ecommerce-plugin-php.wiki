@@ -25,7 +25,7 @@ To explain what each file/directory inside `PLUGIN_NAME` is used for:
 
 ## Setup the Site
 
-Please follow `README.md` for the specific ecommerce plugin for more details.
+Please follow **README.md** for the specific ecommerce plugin for more details.
 
 ## Running the Site
 
