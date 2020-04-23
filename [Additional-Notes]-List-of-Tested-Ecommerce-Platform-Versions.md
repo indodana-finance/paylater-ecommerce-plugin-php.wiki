@@ -22,7 +22,7 @@
             <td>3.9.x</td>
             <td>5.2.x</td>
             <td>7.2</td>
-            <td bgcolor="#b7e1cd">Success</td>
+            <td bgcolor="#B7E1CD">Success</td>
         </tr>
         <tr>
             <td>WoocommerceV4</td>
