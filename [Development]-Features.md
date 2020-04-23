@@ -1,3 +1,20 @@
+## Core Features
+
+### Customer
+
+- Get installment options when checkout using Indodana
+- Perform checkout to Indodana payment page when proceeding the checkout
+
+### Admin
+- Update merchant configuration
+
+### Automatic
+- Report to Sentry if errors happened
+  > Sentry will retrieve the DSN from Indodana API
+- Notify pending transaction from Indodana
+
+For more details on how each feature supposed to do, see [Plugin Test Plan](https://github.com/indodana/paylater-ecommerce-plugin-php/wiki/%5BDevelopment%5D-Test-Plan)
+
 ## IndodanaCommon
 
 ### Why?
