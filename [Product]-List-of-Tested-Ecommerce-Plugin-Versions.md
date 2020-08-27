@@ -1,4 +1,4 @@
-> Please request the maintainer if you happen to successfully run the plugin on an ecommerce platform with different specifications than below
+> Please request the maintainer if you happen to successfully run the plugin on an ecommerce framework with different specifications than below
 
 <table>
     <thead>
