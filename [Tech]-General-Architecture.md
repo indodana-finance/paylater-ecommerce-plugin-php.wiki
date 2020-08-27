@@ -1,6 +1,6 @@
 # General Architecture
 
-[[https://github.com/indodana/paylater-ecommerce-plugin-php/blob/add_generic_product_and_tech_docs/img/tech_general-architecture.png|alt=tech_general-architecture]]
+[[https://github.com/indodana/paylater-ecommerce-plugin-php/blob/master/img/tech_general-architecture.png|alt=tech_general-architecture]]
 
 ## Terms and Definitions
 
