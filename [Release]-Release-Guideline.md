@@ -1,10 +1,10 @@
-1. Create a new tag with format `<plugin-name>-<version>`
+1. Create a new Git tag with format `<plugin-name>-<version>`
    - `plugin-name` must have the format `<ecommerce-name>V<major-version>`
    - `version` must follows [Semantic Versioning](https://semver.org)
 
    Example: `MagentoV1-1.0.0`, `OpencartV2-1.3.2`, `WoocommerceV4-2.1.13`
 
-2. A release will be automatically created
+2. A Github release will be automatically created
    
    > Make sure that `plugin-name` is registered on [Github Release Workflow](https://github.com/indodana/paylater-ecommerce-plugin-php/blob/master/.github/workflows/release.yml). Else, this won't work
 
