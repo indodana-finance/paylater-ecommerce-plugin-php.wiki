@@ -6,6 +6,6 @@
 
 2. A Github release will be automatically created
    
-   > Make sure that `plugin-name` is registered on [Github Release Workflow](https://github.com/indodana/paylater-ecommerce-plugin-php/blob/master/.github/workflows/release.yml). Else, this won't work
+   > Make sure that `plugin-name` is registered on our [Github Release Workflow](https://github.com/indodana/paylater-ecommerce-plugin-php/blob/master/.github/workflows/release.yml). Else, this won't work
 
 3. Include the link of zipped file on the release to [Indodana PayLater Documentation](https://indodana.gitbook.io/indodana-paylater/integrations/e-commerce-plugins) so that the merchant can download it
