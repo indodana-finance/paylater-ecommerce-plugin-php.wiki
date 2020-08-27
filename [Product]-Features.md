@@ -30,7 +30,7 @@ As a result, the plugin's developer only needs to *use it* without worrying abou
 - Validate merchant configuration
   > The front-end of the merchant configuration will be handled independently by the respective plugin. This feature only **validates values that have been passed from the front-end**
 - Check whether the authorization token is valid
-  > Used on `Notify Transaction` and `Refund` feature to determine whether it's incoming request is valid from Indodana
+  > Used on `Notify Transaction` feature to determine whether it's incoming request is valid from Indodana
 
 ### Additional Features
 
