@@ -1,3 +1,7 @@
+## General
+
+- We're using [PSR-2](https://www.php-fig.org/psr/psr-2/) convention to dictate how we code this repository
+
 ## IndodanaCommon
 
 All `camelCase`
