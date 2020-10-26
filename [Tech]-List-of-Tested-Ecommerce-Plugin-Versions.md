@@ -31,5 +31,12 @@
             <td>7.2</td>
             <td>Success</td>
         </tr>
+        <tr>
+            <td rowspan=3>OpencartV2</td>
+            <td>2.0.x.x</td>
+            <td>-</td>
+            <td>5.6</td>
+            <td>Success</td>
+        </tr>
     </tbody>
 </table>
