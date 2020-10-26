@@ -38,5 +38,17 @@
             <td>5.6</td>
             <td>Success</td>
         </tr>
+        <tr>
+            <td>2.1.x.x</td>
+            <td>-</td>
+            <td>5.6</td>
+            <td>Success</td>
+        </tr>
+        <tr>
+            <td>2.2.x.x</td>
+            <td>-</td>
+            <td>5.6</td>
+            <td>Success</td>
+        </tr>
     </tbody>
 </table>
