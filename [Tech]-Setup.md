@@ -58,8 +58,6 @@
    $ sudo mv composer.phar /usr/local/bin/composer
    ```
 
-# Running the Website
-
 ## Setup the Site
 
 Please follow **README.md** for the specific ecommerce plugin for more details.
