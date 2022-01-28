@@ -1,4 +1,4 @@
-# Initial Setup
+## Initial Setup
 
 1. Add these repositories to install PHP
 
