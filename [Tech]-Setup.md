@@ -58,11 +58,11 @@
    $ sudo mv composer.phar /usr/local/bin/composer
    ```
 
-## Setup the Site
+## Setup the E-Commerce Site
 
 Please follow **README.md** for the specific ecommerce plugin for more details.
 
-## Running the Site
+## Running the E-Commerce Site
 
 We're using `Makefile` to install dependencies, build and run the site. Our conventions are:
 ```shell
